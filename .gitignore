@@ -1,0 +1,7 @@
+*.log
+*.env
+*.thumbs.db
+desktop.ini
+*.tmp
+*.swp
+!important.log
